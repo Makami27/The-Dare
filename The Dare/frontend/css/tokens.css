@@ -1,0 +1,32 @@
+:root {
+  /* Color — "night house" palette, not a generic dark theme */
+  --night-base: #0b0e14;      /* page background */
+  --night-surface: #141924;   /* cards, panels */
+  --night-surface-raised: #1b2230;
+
+  --ink-lit: #ede6d6;         /* primary text — parchment/flashlight-lit */
+  --ink-dim: #8b93a3;         /* secondary text — desaturated blue-grey */
+
+  --amber: #c99a4b;           /* interactive / safe accent */
+  --amber-dim: #7a6335;
+
+  --danger: #7a1f1f;          /* danger accent — dried blood, not neon */
+  --danger-bright: #a53939;   /* used only at highest tension */
+
+  /* Type */
+  --font-display: "Crimson Pro", Georgia, serif;
+  --font-ui: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  --text-scene: 1.25rem;
+  --text-body: 1rem;
+  --text-small: 0.85rem;
+
+  /* Spacing (4px base scale) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 40px;
+
+  --radius: 6px;
+}

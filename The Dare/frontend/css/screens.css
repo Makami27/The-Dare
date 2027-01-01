@@ -1,0 +1,100 @@
+.screen {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-4) var(--space-3);
+  position: relative;
+  z-index: 2; /* above the vignette */
+}
+
+/* Join screen — centered, minimal, sets the tone before anything happens */
+.screen-join {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-4);
+}
+
+.screen-join h1 {
+  font-size: 2rem;
+  color: var(--ink-lit);
+}
+
+.screen-join p {
+  color: var(--ink-dim);
+  max-width: 42ch;
+}
+
+.screen-join form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  width: 100%;
+  max-width: 320px;
+}
+
+/* Lobby */
+.screen-lobby h2 {
+  font-size: 1.4rem;
+  margin-bottom: var(--space-1);
+}
+
+.screen-lobby .subtitle {
+  color: var(--ink-dim);
+  font-size: var(--text-small);
+  margin-bottom: var(--space-4);
+}
+
+/* Scene — the core screen. Text at top (readable, unhurried), choices
+   pinned to the bottom third for thumb reach. */
+.screen-scene {
+  justify-content: space-between;
+  min-height: 100dvh;
+}
+
+.scene-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-4);
+}
+
+.scene-header .room-label {
+  font-size: var(--text-small);
+  color: var(--ink-dim);
+}
+
+.scene-text {
+  font-family: var(--font-display);
+  font-size: var(--text-scene);
+  line-height: 1.6;
+  max-width: 34ch;
+}
+
+.scene-footer {
+  margin-top: var(--space-4);
+}
+
+/* Ending */
+.screen-ending {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-3);
+}
+
+.screen-ending.survived h1 {
+  color: var(--amber);
+}
+
+.screen-ending.caught h1 {
+  color: var(--danger-bright);
+}
+
+@media (min-width: 640px) {
+  .screen {
+    max-width: 480px;
+    margin: 0 auto;
+    width: 100%;
+  }
+}
